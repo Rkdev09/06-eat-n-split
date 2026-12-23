@@ -1,70 +1,47 @@
-# Getting Started with Create React App
+# Eat-'N-Split 🍕
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A React app to split bills with friends and track who owes whom.
 
-## Available Scripts
+I'm building this while following Jonas Schmedtmann's **Ultimate React Course** on Udemy. It's a learning project, so it grows step by step.
 
-In the project directory, you can run:
+## Features
 
-### `npm start`
+### Done ✅
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- Shows a list of friends with their photo and name
+- Shows each friend's balance in a different color:
+  - 🔴 **Red:** you owe them money ("You owe Clark 7€")
+  - 🟢 **Green:** they owe you money ("Sarah owes you 20€")
+  - ⚪ **No color:** you're even ("You and Anthony are even")
+- A "Select" button for each friend (it doesn't do anything yet)
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### Coming next ⏳
 
-### `npm test`
+- Add a new friend with a form (name and image)
+- Select a friend to split a bill with
+- Split a bill and update the balance
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## What I practiced
 
-### `npm run build`
+- Breaking the UI into components (`App`, `FriendsList`, `Friend`)
+- Rendering a list with `map()` and giving each item a unique `key`
+- Passing data with props and destructuring them
+- Conditional rendering with `&&`
+- Styling with `className` and CSS classes
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Tech
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- React 19
+- Create React App
+- Plain CSS
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Run it locally
 
-### `npm run eject`
+```bash
+git clone https://github.com/Rkdev09/06-eat-n-split.git
+cd 06-eat-n-split
+npm install
+npm start
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Then open [http://localhost:3000](http://localhost:3000) in your browser.
