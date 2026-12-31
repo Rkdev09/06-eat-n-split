@@ -2,11 +2,9 @@
 
 A React app to split bills with friends and track who owes whom.
 
-I'm building this while following Jonas Schmedtmann's **Ultimate React Course** on Udemy. It's a learning project, so it grows step by step.
+I'm building this while following Jonas Schmedtmann's **Ultimate React Course** on Udemy. It's a learning project, and all the course features are now complete ✅
 
 ## Features
-
-### Done ✅
 
 - Shows a list of friends with their photo and name
 - Shows each friend's balance in a different color:
@@ -29,10 +27,11 @@ I'm building this while following Jonas Schmedtmann's **Ultimate React Course** 
   - The friend's balance updates and the form closes
     - If you paid, your friend owes you their share 🟢
     - If your friend paid, you owe them your share 🔴
+  - The form resets when you switch to a different friend
 
-### Coming next ⏳
+## Limitations
 
-- Reset the split bill form when you switch to a different friend
+- Data is not saved: refreshing the page brings back the starting friends and balances
 
 ## What I practiced
 
@@ -51,6 +50,7 @@ I'm building this while following Jonas Schmedtmann's **Ultimate React Course** 
 - Passing functions as props to send data up to the parent
 - Optional chaining (`?.`) to avoid errors with `null`
 - Dynamic CSS classes with `className`
+- Using the `key` prop to reset a component's state
 
 ## Tech
 
